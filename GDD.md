@@ -7,7 +7,7 @@ Level Design
 Technical
 Scenes
 
-    Main Menu (needs continue button to avoid level select when possible)
+    Main Menu (?)
     Town/Wilds
     Gameplay
 
@@ -25,10 +25,7 @@ Nodes/Sprites
         Entity (abstract superclass)
             Player
             Enemy
-        WorldObject (abstract superclass)
-            Bacon
-            Keys
-            Gates
+      
 
 MVP Milestones
 Week 1 (7/7 - 7/11/2014)
