@@ -20,17 +20,17 @@ Controls/Input
 Classes/CCBs
 
 Scenes
-        Main Menu
-        Habitat
-        New Game
-        Town
-        Arena
-        Thunderdome
+      Main Menu
+      Habitat
+      New Game
+      Town
+      Arena
+      Thunderdome
     
 Nodes/Sprites
         Monster (abstract superclass)
-            Player
-            Enemy
+        Player
+        Enemy
       
 
 MVP Milestones
