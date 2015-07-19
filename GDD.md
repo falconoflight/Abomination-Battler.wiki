@@ -7,22 +7,28 @@ Level Design
 Technical
 Scenes
 
-    Main Menu (?)
-    Town/Wilds
-    Gameplay
+    Main Menu 
+    New Game
+    Thunderdome
+    Habitat
+
 
 Controls/Input
 
-   
+   Touch
 
 Classes/CCBs
 
 Scenes
         Main Menu
-        Gameplay
+        Habitat
+        New Game
+        Town
+        Arena
+        Thunderdome
     
 Nodes/Sprites
-        Entity (abstract superclass)
+        Monster (abstract superclass)
             Player
             Enemy
       
