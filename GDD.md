@@ -42,11 +42,14 @@ Week 2 (7/14 - 7/18/2014) - finishing a playable build
 
     
 Week 3 (7/21 - 7/25/2014)
-
+choose your monster
+name your monster
+virtual pet mechanics and stats
     
 
 Week 4 (7/28 - 8/1/2014) - finishing core gameplay
-
+add battler
+push notifications
     
 
 Week 5 (8/4 - 8/8/2014)
