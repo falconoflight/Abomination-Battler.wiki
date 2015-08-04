@@ -23,8 +23,6 @@ Scenes
       Main Menu
       Habitat
       New Game
-      Town
-      Arena
       Thunderdome
     
 Nodes/Sprites
@@ -49,11 +47,12 @@ virtual pet mechanics and stats
 
 Week 4 (7/28 - 8/1/2014) - finishing core gameplay
 add battler
-push notifications
     
 
 Week 5 (8/4 - 8/8/2014)
-
+push notifications
+battle other players
+show stats
    
 
 Week 6 (8/11 - 8/15/2014) - finishing the polish
