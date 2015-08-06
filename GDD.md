@@ -50,8 +50,8 @@ add battler
     
 
 Week 5 (8/4 - 8/8/2014)
-push notifications
-battle other players
+push notifications???
+
 show stats
    
 
@@ -66,3 +66,7 @@ Week 6 (8/11 - 8/15/2014) - finishing the polish
     Status API Training Shop Blog About Help 
 
     © 2015 GitHub, Inc. Terms Privacy Security Contact 
+
+
+battle other players - next update
+levels money shop - update after that
